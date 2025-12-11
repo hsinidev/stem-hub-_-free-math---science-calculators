@@ -1,7 +1,7 @@
 # 🚀 STEM Hub (doodax.com)
 
 <div align="center">
-  <a href="https://doodax.com">
+  <a href="https://doodax.com/tools/stem-hub-free-math-&-science-calculators/index.html">
     <img src="https://img.shields.io/badge/Live_Demo-doodax.com-4f46e5?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo" />
   </a>
   <img src="https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react" />
